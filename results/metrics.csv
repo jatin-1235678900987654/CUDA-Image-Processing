@@ -1,0 +1,4 @@
+filename,width,height,kernel_ms,total_ms
+image_001.jpg,2048,1536,36.5123,36.5123
+image_002.jpg,2048,1536,34.1017,34.1017
+image_003.jpg,4096,2736,124.503,124.503

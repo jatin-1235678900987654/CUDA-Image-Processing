@@ -1,0 +1,9 @@
+2025-11-30 23:10:00 START
+Found 3 images.
+Processing: data/image_001.jpg
+Done: image_001.jpg (2048x1536) kernel_ms=36.5123
+Processing: data/image_002.jpg
+Done: image_002.jpg (2048x1536) kernel_ms=34.1017
+Processing: data/image_003.jpg
+Done: image_003.jpg (4096x2736) kernel_ms=124.503
+All done.
